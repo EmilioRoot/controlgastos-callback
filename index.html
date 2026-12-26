@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Volver a Control de gastos</title>
+</head>
+<body>
+<p><a id="volver" href="controlgastos://callback">Volver a Control de gastos</a></p>
+<script>
+  // Solo reenvía la respuesta del banco a la app. No guarda ni envía nada.
+  var destino = "controlgastos://callback" + location.search;
+  document.getElementById("volver").href = destino;
+  location.replace(destino);
+</script>
+</body>
+</html>
